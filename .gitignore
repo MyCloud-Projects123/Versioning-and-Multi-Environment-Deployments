@@ -1,0 +1,8 @@
+# Local terraform state and plugins
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Secret variables (The file you just put your Project ID in!)
+terraform.tfvars
+*.tfvars
